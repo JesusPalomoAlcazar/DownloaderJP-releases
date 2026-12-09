@@ -3,7 +3,8 @@
 Descargador y conversor multimedia para Windows: pega el enlace de un vídeo, una canción o una lista de
 reproducción y guárdalo como vídeo (MP4, MKV o WebM) o solo como audio (MP3, M4A, Opus, OGG, FLAC o WAV).
 Funciona con YouTube, Vimeo, SoundCloud, X, Instagram, TikTok, Twitch y más de mil sitios, y con enlaces directos
-a ficheros como `.mp4` o `.mp3`.
+a ficheros como `.mp4` o `.mp3`. También descarga otros ficheros (`.zip`, `.rar`, `.exe`, `.pdf`…) y trae un
+editor para unir canciones y quitarles trozos.
 
 Desarrollado por [Jesús Palomo](https://jesuspalomoalcazar.github.io/).
 
@@ -11,12 +12,18 @@ Desarrollado por [Jesús Palomo](https://jesuspalomoalcazar.github.io/).
 
 - **Elegir formato y calidad:** al analizar un enlace se muestran las resoluciones que ofrece el sitio y el peso
   estimado. Para música puedes elegir la calidad del MP3 o un formato sin pérdida.
-- **Carátula y datos de la canción:** se guardan título, artista y carátula dentro del archivo.
+- **Carátula y datos de la canción:** se guardan título, artista y carátula dentro del archivo. La carátula se
+  puede quitar en cada descarga, en *Opciones avanzadas*.
 - **Listas de reproducción:** se descargan todas las pistas de la lista.
 - **Opciones avanzadas:** recortar un tramo (solo se descarga esa parte), subtítulos (dentro del vídeo o en un
   `.srt` aparte) y nombre del archivo. El recorte y los subtítulos no se pueden usar con listas.
 - **Cola de descargas:** varias descargas a la vez (de 1 a 4; 2 por defecto), con pausa, reanudación, reintento y
   límite de velocidad. Al cerrar el programa la cola se pausa y se recupera la próxima vez que lo abras.
+- **Otros ficheros:** los enlaces a `.zip`, `.rar`, `.exe`, `.pdf` y similares se descargan tal cual, con su
+  nombre original, y también se pueden pausar y reanudar.
+- **Editor de música:** arrastra una o varias canciones, mira su forma de onda, selecciona y elimina los trozos que
+  no quieras, cambia el orden y escúchalas. Después se guardan todas unidas en un solo archivo (MP3, M4A, FLAC,
+  WAV, OGG u OPUS).
 - **Canciones de Spotify:** Spotify está protegido y no se puede descargar, pero con **Buscar en fuentes sin DRM**
   DownloaderJP busca la misma grabación en YouTube y le pone el título, el artista y la carátula de Spotify
   (solo canciones sueltas, no álbumes ni listas).
